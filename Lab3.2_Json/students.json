@@ -1,0 +1,19 @@
+{
+  "sinhvien": [
+    {
+      "MSSV": "2312201",
+      "hoten": "Trần Văn Quý",
+      "tuoi": 24,
+      "diem": 8.5,
+      "tongiao": false
+    },
+
+    {
+      "MSSV": "2312778",
+      "hoten": "Phan Thị Bảo Trâm",
+      "tuoi": 20,
+      "diem": 9.0,
+      "tongiao": true
+    }
+  ]
+}
